@@ -1,0 +1,14 @@
+# code created by gbriel chavarriaga
+# 9C 5-sep-2025
+# naming
+
+age = 15
+student_name = "Gabriel"
+first_and_last_name = "Gabriel Chavarriaga Restrepo"
+counter = 0
+counter = +1
+print(counter)
+greeting = "welcome, "
+name = "Gabriel"
+message = (greeting + name)
+print (message)
